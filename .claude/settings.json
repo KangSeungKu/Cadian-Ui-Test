@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(/.claude/skills/design-automation-rules/**)",
+      "Edit(/.claude/skills/ui-composition-rules/**)",
+      "Bash(curl -s -o /dev/null -w \"GET / = %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"GET /mypage/licenses = %{http_code}\\\\n\" http://localhost:5173/mypage/licenses)",
+      "Bash(curl -s -o /dev/null -w \"GET /console/org-cadian/dashboard = %{http_code}\\\\n\" http://localhost:5173/console/org-cadian/dashboard)",
+      "Bash(curl -s -o /dev/null -w \"GET /sso/orgs = %{http_code}\\\\n\" http://localhost:5173/sso/orgs)",
+      "Bash(curl -s -o /dev/null -w \"GET /desktop = %{http_code}\\\\n\" http://localhost:5173/desktop)",
+      "Bash(curl -s http://localhost:5173/mypage/licenses)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173/mypage/licenses)"
+    ]
+  }
+}
